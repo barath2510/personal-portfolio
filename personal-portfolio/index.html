@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barath M — Computer Science and Engineering student and aspiring full-stack developer.">
+  <title>Barath M | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">BARATH<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">☼</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Hello, I'm <span>Barath M.</span><br>Building ideas into<br>digital experiences.</h1>
+        <p class="hero-description">I'm an aspiring full-stack developer interested in creating useful, accessible and responsive web experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 Tamil Nadu, India</span><span>✦ Open to learning opportunities</span></div>
+      </div>
+      <div class="hero-card">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
+          <pre><code><b>const</b> developer = {
+  name: <em>"Barath M"</em>,
+  field: <em>"Computer Science"</em>,
+  focus: <em>"Full-Stack Development"</em>,
+  skills: [
+    <em>"Java"</em>, <em>"C"</em>, <em>"C++"</em>,
+    <em>"HTML"</em>, <em>"CSS"</em>, <em>"JavaScript"</em>
+  ],
+  mindset: <em>"Always learning"</em>
+};</code></pre>
+        </div>
+        <div class="floating-tag tag-top">CREATIVE THINKING ✦</div>
+        <div class="floating-tag tag-bottom">LEARN · BUILD · IMPROVE</div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="about">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>me.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-mark">B<span>.</span></div>
+          <div class="about-text">
+            <h3>Curious mind. Practical builder.</h3>
+            <p>I'm Barath, a Computer Science and Engineering student who enjoys learning how technology works and using that knowledge to build projects. I'm developing my skills in programming and web development, with a goal of becoming a capable full-stack developer.</p>
+            <p>I believe in learning by doing: understanding a concept, applying it in a project, and improving through feedback.</p>
+            <div class="quick-facts"><div><strong>2029</strong><small>Expected graduation</small></div><div><strong>8.5</strong><small>Current score / CGPA (update if needed)</small></div><div><strong>CSE</strong><small>Area of study</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">02 / EDUCATION</p><h2>My learning <span>journey.</span></h2></div>
+      <article class="timeline-card">
+        <div class="timeline-date">2025 — 2029</div>
+        <div><h3>B.E. Computer Science and Engineering</h3><p class="institution">SRM TRP Engineering College · Tamil Nadu</p><p>Building a foundation in computer science, programming, problem-solving and software development.</p></div>
+        <span class="timeline-badge">IN PROGRESS</span>
+      </article>
+      <p class="small-note">Check the college name, dates and score before publishing.</p>
+    </section>
+
+    <section class="section alt-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">03 / TECHNICAL SKILLS</p><h2>Tools I’m learning <span>to use.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Java · C · C++</p><span class="skill-level">FOUNDATION</span></article>
+          <article class="skill-card"><div class="skill-icon">⌨</div><h3>Web development</h3><p>HTML · CSS · JavaScript</p><span class="skill-level">LEARNING</span></article>
+          <article class="skill-card"><div class="skill-icon">◈</div><h3>Developer tools</h3><p>Git · GitHub · VS Code</p><span class="skill-level">LEARNING</span></article>
+          <article class="skill-card"><div class="skill-icon">✧</div><h3>Core strengths</h3><p>Problem-solving · Teamwork · Curiosity</p><span class="skill-level">GROWING</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 / SELECTED PROJECTS</p><h2>Things I’ve <span>worked on.</span></h2><p class="section-intro">Add your own completed projects here. Replace the sample cards below before submitting.</p></div>
+      <div class="projects-grid">
+        <article class="project-card"><div class="project-visual visual-one"><span>01</span><div class="visual-symbol">⌘</div></div><div class="project-info"><p class="project-type">WEB DEVELOPMENT · STARTER</p><h3>Personal Portfolio Website</h3><p>A responsive website introducing my background, skills, education and projects.</p><div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#contact" class="text-link">Ask me about this project ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-two"><span>02</span><div class="visual-symbol">⌁</div></div><div class="project-info"><p class="project-type">YOUR NEXT PROJECT</p><h3>Project title goes here</h3><p>Write 2–3 lines explaining the problem, what you built and what you learned.</p><div class="tech-tags"><span>Technology</span><span>Technology</span></div><a href="#contact" class="text-link">Project details ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="contact">
+      <div class="container contact-grid">
+        <div><div class="section-heading"><p class="eyebrow">05 / CONTACT</p><h2>Let’s connect and <span>create.</span></h2></div><p class="contact-copy">Have a project idea, learning opportunity or suggestion? Send me a message.</p><div class="contact-links"><a href="mailto:YOUR_EMAIL@example.com">✉ YOUR_EMAIL@example.com</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">↗ LinkedIn profile</a><a href="https://github.com/" target="_blank" rel="noreferrer">↗ GitHub profile</a></div></div>
+        <form class="contact-form" id="contact-form">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Your email</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button class="button primary" type="submit">Prepare email <span>↗</span></button>
+          <p class="form-note" id="form-note">This opens your email app with the message prepared.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">BARATH<span>.</span></a><p>Designed and built with HTML, CSS & JavaScript.</p><p>© <span id="year"></span> Barath M</p></div></footer>
+</body>
+</html>
